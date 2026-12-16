@@ -1,0 +1,9 @@
+title: "Олимпиадная математика — Math Olympiad Resources"
+description: "Кружки, сборы, курсы, задачи, геометрия и подготовка к ВСОШ. Mathematical olympiad training resources, problem sets and courses."
+lang: ru
+url: "https://lanskoykirill.github.io"
+baseurl: "/OlympiadMath"
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
